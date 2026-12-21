@@ -4,8 +4,8 @@
 import PackageDescription
 
 struct PackageMetadata {
-	static let version = "3.0.1"
-	static let checksum = "bf656cbd2f1f644f44a05ce913eb048d7f62378f77282490e5ff2ee8c6e4cb3a"
+	static let version = "3.0.2"
+	static let checksum = "f39b1a95ac614791a655516f078c14d3470b33dd6fbaec37b6c3196210a2fef6"
 }
 
 let package = Package(

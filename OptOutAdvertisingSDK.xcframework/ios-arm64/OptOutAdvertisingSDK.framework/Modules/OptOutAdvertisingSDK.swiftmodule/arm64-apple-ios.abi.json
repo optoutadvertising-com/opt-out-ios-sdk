@@ -6145,315 +6145,315 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Networking\/Requests\/AdEnvironment\/AdConfigRequest.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Networking\/Requests\/AdEnvironment\/AdConfigRequest.swift",
       "kind": "StringLiteral",
       "offset": 395,
       "length": 14,
       "value": "\"gdpr_consent\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Networking\/Requests\/AdEnvironment\/AdConfigRequest.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Networking\/Requests\/AdEnvironment\/AdConfigRequest.swift",
       "kind": "StringLiteral",
       "offset": 511,
       "length": 13,
       "value": "\"sdk_version\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Networking\/Requests\/AdEnvironment\/AdConfigRequest.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Networking\/Requests\/AdEnvironment\/AdConfigRequest.swift",
       "kind": "Array",
       "offset": 663,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Networking\/Evironments\/AdNetworkEnvironment.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Networking\/Evironments\/AdNetworkEnvironment.swift",
       "kind": "StringLiteral",
       "offset": 88,
       "length": 27,
       "value": "\"prebid.optinadserving.com\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/AdPreferencesService.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/AdPreferencesService.swift",
       "kind": "StringLiteral",
       "offset": 237,
       "length": 26,
       "value": "\"OptOutGamblingPreference\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/AdService.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/AdService.swift",
       "kind": "Dictionary",
       "offset": 382,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/AdService.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/AdService.swift",
       "kind": "Dictionary",
       "offset": 437,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Models\/AdSlot.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Models\/AdSlot.swift",
       "kind": "StringLiteral",
       "offset": 766,
       "length": 7,
       "value": "\"debug\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Networking\/Routes\/AdEnvironment\/AdvertisementRoute.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Networking\/Routes\/AdEnvironment\/AdvertisementRoute.swift",
       "kind": "StringLiteral",
       "offset": 74,
       "length": 17,
       "value": "\"\/prebid\/display\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/Events\/BridgeEvent.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/Events\/BridgeEvent.swift",
       "kind": "StringLiteral",
       "offset": 45,
       "length": 11,
       "value": "\"add-event\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/Events\/BridgeEvent.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/Events\/BridgeEvent.swift",
       "kind": "StringLiteral",
       "offset": 77,
       "length": 14,
       "value": "\"remove-event\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConfigurationService.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConfigurationService.swift",
       "kind": "BooleanLiteral",
       "offset": 960,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConfigurationService.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConfigurationService.swift",
       "kind": "IntegerLiteral",
       "offset": 1078,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Networking\/Routes\/AdEnvironment\/ConsentRoute.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Networking\/Routes\/AdEnvironment\/ConsentRoute.swift",
       "kind": "StringLiteral",
       "offset": 68,
       "length": 16,
       "value": "\"\/optoutconsent\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConsentService.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConsentService.swift",
       "kind": "BooleanLiteral",
       "offset": 407,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConsentService.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConsentService.swift",
       "kind": "BooleanLiteral",
       "offset": 455,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConsentService.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConsentService.swift",
       "kind": "BooleanLiteral",
       "offset": 505,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConsentService.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConsentService.swift",
       "kind": "BooleanLiteral",
       "offset": 552,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConsentService.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/ConsentService.swift",
       "kind": "StringLiteral",
       "offset": 595,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Error\/ErrorCode.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Error\/ErrorCode.swift",
       "kind": "IntegerLiteral",
       "offset": 57,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Error\/ErrorCode.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Error\/ErrorCode.swift",
       "kind": "IntegerLiteral",
       "offset": 76,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Error\/ErrorCode.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Error\/ErrorCode.swift",
       "kind": "IntegerLiteral",
       "offset": 103,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Error\/ErrorCode.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Error\/ErrorCode.swift",
       "kind": "IntegerLiteral",
       "offset": 125,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Error\/ErrorCode.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Error\/ErrorCode.swift",
       "kind": "IntegerLiteral",
       "offset": 154,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Networking\/Routes\/AdEnvironment\/EventRoute.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Networking\/Routes\/AdEnvironment\/EventRoute.swift",
       "kind": "StringLiteral",
       "offset": 66,
       "length": 14,
       "value": "\"\/event\/mraid\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Networking\/Routes\/JSEnvironment\/IosJsRoute.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Networking\/Routes\/JSEnvironment\/IosJsRoute.swift",
       "kind": "StringLiteral",
       "offset": 66,
       "length": 13,
       "value": "\"\/sdk\/ios.js\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Networking\/Evironments\/JSNetworkEnvironment.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Networking\/Evironments\/JSNetworkEnvironment.swift",
       "kind": "StringLiteral",
       "offset": 96,
       "length": 27,
       "value": "\"cdn.optoutadvertising.com\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/OpenMeasurement\/OpenMeasurementManager.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Services\/OpenMeasurement\/OpenMeasurementManager.swift",
       "kind": "StringLiteral",
       "offset": 602,
       "length": 9,
       "value": "\"Pinchnl\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/OptOutAd.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/OptOutAd.swift",
       "kind": "BooleanLiteral",
       "offset": 1027,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/OptOutAdvertising.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/OptOutAdvertising.swift",
       "kind": "IntegerLiteral",
       "offset": 1208,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/OptOutAdView.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/OptOutAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 543,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/OptOutAdView.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/OptOutAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 726,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeState.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeState.swift",
       "kind": "StringLiteral",
       "offset": 68,
       "length": 9,
       "value": "\"loading\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeState.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeState.swift",
       "kind": "StringLiteral",
       "offset": 99,
       "length": 9,
       "value": "\"default\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeState.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeState.swift",
       "kind": "StringLiteral",
       "offset": 124,
       "length": 8,
       "value": "\"hidden\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeViewModel.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeViewModel.swift",
       "kind": "BooleanLiteral",
       "offset": 624,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeViewModel.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeViewModel.swift",
       "kind": "BooleanLiteral",
       "offset": 703,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeWebView.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeWebView.swift",
       "kind": "StringLiteral",
       "offset": 346,
       "length": 7,
       "value": "\"mraid\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeWebView.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/WebAdView\/Bridge\/OptOutBridgeWebView.swift",
       "kind": "BooleanLiteral",
       "offset": 388,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Models\/OptOutConfiguration.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Models\/OptOutConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 200,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Models\/OptOutConfiguration.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Models\/OptOutConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 229,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Domain\/Models\/OptOutConfiguration.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Domain\/Models\/OptOutConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 252,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/NativeAdView\/OptOutNativeAdViewModel.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/NativeAdView\/OptOutNativeAdViewModel.swift",
       "kind": "Dictionary",
       "offset": 291,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Views\/NativeAdView\/OptOutNativeAdViewModel.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Views\/NativeAdView\/OptOutNativeAdViewModel.swift",
       "kind": "IntegerLiteral",
       "offset": 485,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/daan\/Developer\/iOS\/opt-out-source\/OptOutAdvertisingSDK\/Source\/Utils\/VisibilityObserver.swift",
+      "filePath": "\/Users\/mhelder\/Documents\/git\/projects\/Optout-iOS-SDK-source\/OptOutAdvertisingSDK\/Source\/Utils\/VisibilityObserver.swift",
       "kind": "FloatLiteral",
       "offset": 411,
       "length": 3,
